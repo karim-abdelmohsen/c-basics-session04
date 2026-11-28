@@ -1,5 +1,7 @@
-﻿using System.Drawing;
+﻿using Microsoft.Extensions.Options;
+using System.Drawing;
 using System.Numerics;
+using System.Reflection;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace c_basics_session04
@@ -83,9 +85,21 @@ namespace c_basics_session04
             new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
             afterward.
             */
-            double[] prices3 = { 25.5, 40.0 };
-            LibraryMethods.ReplaceArray(ref prices3);
-            Console.WriteLine(prices3.Length); 
+            //double[] prices3 = { 25.5, 40.0 };
+            //LibraryMethods.ReplaceArray(ref prices3);
+            //Console.WriteLine(prices3.Length); 
+            #endregion
+            #region Question(9)
+            /* 9- Write a method bool TryGetPrice(string title, out double price) that returns true and 
+            sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price 
+            to 0.Call it 1 and print the price if found
+            Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Call
+            it once with only a title, and once passing both a title and pages.
+            */
+            if (LibraryMethods.TryGetPrice("Clean Code", out double price))
+            {
+                Console.WriteLine(price);  
+            }
             #endregion
 
 
