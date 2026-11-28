@@ -24,13 +24,13 @@ namespace c_basics_session04
             //Console.WriteLine(shelfCopies[1, 0]);   
             #endregion
             #region Question(3)
-            /*Write a method called PrintWelcomeMessage that takes no parameters and prints 
+            /* 3-Write a method called PrintWelcomeMessage that takes no parameters and prints 
             "Welcome to the Library!".Call it from Main.
             */
             //LibraryMethods.PrintWelcomeMessage();
             #endregion
             #region Question(4)
-            /*Write a method PrintBookTitle(string title) that 
+            /* 4- Write a method PrintBookTitle(string title) that 
               prints "Book title: " + title.Call it with "Clean Code".
             */
             //LibraryMethods.PrintBookTitle("Clean Code");
@@ -41,14 +41,29 @@ namespace c_basics_session04
             int pages = 400; and print pages afterward.
             What do you expect to see, and why? 
            */
-            int pages = 400;
-            LibraryMethods.AddBonusPages(pages);
-            Console.WriteLine(pages);   
-             /* Expected: 400
-               Why: int is a value type, so the method receives a COPY of pages.
-               Changing the copy doesn't affect the original variable.
-             */
+            //int pages = 400;
+            //LibraryMethods.AddBonusPages(pages);
+            //Console.WriteLine(pages);
+            /* Expected: 400
+              Why: int is a value type, so the method receives a COPY of pages.
+              Changing the copy doesn't affect the original variable.
+            */
             #endregion
+            #region Question(6)
+             /* 6- Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].
+            Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.
+            What do you expect to see, and why?
+             */
+            double[] prices2 = { 25.5, 40.0 };
+            LibraryMethods.ApplyDiscount(prices2);
+            Console.WriteLine(prices2[0]);  
+                /* Expected: 20.5
+                 Why: arrays are reference types, so the method receives a copy of the
+                 REFERENCE, which still points to the same array in memory.
+                 Modifying an element changes the original array.
+                */
+            #endregion
+
 
 
 

@@ -27,6 +27,13 @@ namespace c_basics_session04
             pages += 50;
         }
         #endregion
+        #region Question(6)
+        // Q6
+        public static void ApplyDiscount(double[] prices)
+        {
+            prices[0] -= 5;
+        }
+        #endregion
 
     }
 }
