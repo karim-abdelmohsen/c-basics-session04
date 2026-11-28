@@ -34,6 +34,14 @@ namespace c_basics_session04
             prices[0] -= 5;
         }
         #endregion
+        #region Question(7)
+        // Q7
+        public static void AddBonusPagesByRef(ref int pages)
+        {
+            pages += 50;
+        }
+
+        #endregion
 
     }
 }

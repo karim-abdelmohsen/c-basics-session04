@@ -36,11 +36,11 @@ namespace c_basics_session04
             //LibraryMethods.PrintBookTitle("Clean Code");
             #endregion
             #region Question(5)
-           /* 5- Write a method AddBonusPages(int pages) that adds 50 to pages. 
-            Call it with a variable
-            int pages = 400; and print pages afterward.
-            What do you expect to see, and why? 
-           */
+            /* 5- Write a method AddBonusPages(int pages) that adds 50 to pages. 
+             Call it with a variable
+             int pages = 400; and print pages afterward.
+             What do you expect to see, and why? 
+            */
             //int pages = 400;
             //LibraryMethods.AddBonusPages(pages);
             //Console.WriteLine(pages);
@@ -50,19 +50,34 @@ namespace c_basics_session04
             */
             #endregion
             #region Question(6)
-             /* 6- Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].
-            Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.
-            What do you expect to see, and why?
-             */
-            double[] prices2 = { 25.5, 40.0 };
-            LibraryMethods.ApplyDiscount(prices2);
-            Console.WriteLine(prices2[0]);  
-                /* Expected: 20.5
-                 Why: arrays are reference types, so the method receives a copy of the
-                 REFERENCE, which still points to the same array in memory.
-                 Modifying an element changes the original array.
-                */
+            /* 6- Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].
+           Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.
+           What do you expect to see, and why?
+            */
+            //double[] prices2 = { 25.5, 40.0 };
+            //LibraryMethods.ApplyDiscount(prices2);
+            //Console.WriteLine(prices2[0]);  
+            /* Expected: 20.5
+             Why: arrays are reference types, so the method receives a copy of the
+             REFERENCE, which still points to the same array in memory.
+             Modifying an element changes the original array.
+            */
             #endregion
+            #region Question(7)
+             /* 7- Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. 
+              Call it and print pages afterward.
+              How is the result different from question 5 ?
+             */
+            int pages2 = 400;
+            LibraryMethods.AddBonusPagesByRef(ref pages2);
+            Console.WriteLine(pages2);  
+            /* 
+             450
+             Difference from Q5: with ref, the method works on the original variable
+             itself (not a copy), so the change is visible: 450 instead of 400.
+            */
+            #endregion
+
 
 
 
