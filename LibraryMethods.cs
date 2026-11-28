@@ -69,7 +69,15 @@ namespace c_basics_session04
             Console.WriteLine($"Title: {title}, Pages: {pages}");
         }
         #endregion
-
-
+        #region Question(12)
+        // Q12
+        public static void PrintAllTitles(params string[] titles)
+        {
+            foreach (string t in titles)
+            {
+                Console.WriteLine(t);
+            }
+        #endregion
+        }
     }
 }

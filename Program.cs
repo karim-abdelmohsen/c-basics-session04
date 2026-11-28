@@ -112,18 +112,15 @@ namespace c_basics_session04
             /* 11- Using the PrintBookInfo method from the question above, call it by naming the
             parameters, passing pages before title.
             */
-            LibraryMethods.PrintBookInfo(pages: 464, title: "Clean Code");
+            //LibraryMethods.PrintBookInfo(pages: 464, title: "Clean Code");
             #endregion
-
-
-
-
-
-
-
-
-
-
-        }
+            #region Question(12)
+            /* 12- Write a method PrintAllTitles(params string[] titles) 
+            that prints each title on its own line. 
+            Call it with three book titles.
+            */
+            LibraryMethods.PrintAllTitles("Clean Code", "The Pragmatic Programmer", "Refactoring");
+            #endregion
+}
     }
 }
