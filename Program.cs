@@ -96,11 +96,19 @@ namespace c_basics_session04
             Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Call
             it once with only a title, and once passing both a title and pages.
             */
-            if (LibraryMethods.TryGetPrice("Clean Code", out double price))
-            {
-                Console.WriteLine(price);  
-            }
+            //if (LibraryMethods.TryGetPrice("Clean Code", out double price))
+            //{
+            //    Console.WriteLine(price);  
+            //}
             #endregion
+            #region Question(10)
+            /* 10- Using the PrintBookInfo method from the question above, call it by naming the
+            parameters, passing pages before title.
+            */
+            LibraryMethods.PrintBookInfo("Clean Code");        
+            LibraryMethods.PrintBookInfo("Clean Code", 464);  
+            #endregion
+
 
 
 

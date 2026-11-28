@@ -62,7 +62,13 @@ namespace c_basics_session04
             return false;
         }
         #endregion
-
+        #region Question(10)
+        // Q10 
+        public static void PrintBookInfo(string title, int pages = 300)
+        {
+            Console.WriteLine($"Title: {title}, Pages: {pages}");
+        }
+        #endregion
 
 
     }
