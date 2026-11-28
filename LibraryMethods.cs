@@ -42,6 +42,15 @@ namespace c_basics_session04
         }
 
         #endregion
+        #region Question(8)
+        // Q8
+        public static void ReplaceArray(ref double[] prices)
+        {
+            prices = new double[] { 10.0, 12.5, 15.0 };
+        }
+        #endregion
+
+
 
     }
 }

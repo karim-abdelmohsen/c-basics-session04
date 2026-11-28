@@ -1,4 +1,5 @@
-﻿using System.Numerics;
+﻿using System.Drawing;
+using System.Numerics;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace c_basics_session04
@@ -64,19 +65,30 @@ namespace c_basics_session04
             */
             #endregion
             #region Question(7)
-             /* 7- Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. 
-              Call it and print pages afterward.
-              How is the result different from question 5 ?
-             */
-            int pages2 = 400;
-            LibraryMethods.AddBonusPagesByRef(ref pages2);
-            Console.WriteLine(pages2);  
+            /* 7- Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. 
+             Call it and print pages afterward.
+             How is the result different from question 5 ?
+            */
+            //int pages2 = 400;
+            //LibraryMethods.AddBonusPagesByRef(ref pages2);
+            //Console.WriteLine(pages2);  
             /* 
              450
              Difference from Q5: with ref, the method works on the original variable
              itself (not a copy), so the change is visible: 450 instead of 400.
             */
             #endregion
+            #region Question(8)
+            /* 8- Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+            afterward.
+            */
+            double[] prices3 = { 25.5, 40.0 };
+            LibraryMethods.ReplaceArray(ref prices3);
+            Console.WriteLine(prices3.Length); 
+            #endregion
+
+
 
 
 
