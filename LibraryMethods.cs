@@ -20,6 +20,13 @@ namespace c_basics_session04
             Console.WriteLine("Book title: " + title);
         }
         #endregion
+        #region Question(5)
+        // Q5
+        public static void AddBonusPages(int pages)
+        {
+            pages += 50;
+        }
+        #endregion
 
     }
 }

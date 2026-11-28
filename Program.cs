@@ -30,11 +30,26 @@ namespace c_basics_session04
             //LibraryMethods.PrintWelcomeMessage();
             #endregion
             #region Question(4)
-             /*Write a method PrintBookTitle(string title) that 
-               prints "Book title: " + title.Call it with "Clean Code".
-             */
-            LibraryMethods.PrintBookTitle("Clean Code");
+            /*Write a method PrintBookTitle(string title) that 
+              prints "Book title: " + title.Call it with "Clean Code".
+            */
+            //LibraryMethods.PrintBookTitle("Clean Code");
             #endregion
+            #region Question(5)
+           /* 5- Write a method AddBonusPages(int pages) that adds 50 to pages. 
+            Call it with a variable
+            int pages = 400; and print pages afterward.
+            What do you expect to see, and why? 
+           */
+            int pages = 400;
+            LibraryMethods.AddBonusPages(pages);
+            Console.WriteLine(pages);   
+             /* Expected: 400
+               Why: int is a value type, so the method receives a COPY of pages.
+               Changing the copy doesn't affect the original variable.
+             */
+            #endregion
+
 
 
 
