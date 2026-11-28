@@ -13,6 +13,13 @@ namespace c_basics_session04
             Console.WriteLine("Welcome to the Library!");
         }
         #endregion
+        #region Question(4)
+        // Q4 
+        public static void PrintBookTitle(string title)
+        {
+            Console.WriteLine("Book title: " + title);
+        }
+        #endregion
 
     }
 }

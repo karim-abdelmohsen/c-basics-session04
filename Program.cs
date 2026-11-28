@@ -27,8 +27,15 @@ namespace c_basics_session04
             /*Write a method called PrintWelcomeMessage that takes no parameters and prints 
             "Welcome to the Library!".Call it from Main.
             */
-              LibraryMethods.PrintWelcomeMessage();
+            //LibraryMethods.PrintWelcomeMessage();
             #endregion
+            #region Question(4)
+             /*Write a method PrintBookTitle(string title) that 
+               prints "Book title: " + title.Call it with "Clean Code".
+             */
+            LibraryMethods.PrintBookTitle("Clean Code");
+            #endregion
+
 
 
         }
